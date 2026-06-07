@@ -1,0 +1,45 @@
+#tecnologias{
+    background-color:var(--secundary-color);
+    padding:50px 30px;
+}
+#tecnologias article{
+    display:flex;
+    flex-direction:column;
+    gap:40px;   
+    align-items:center;
+}
+#tecnologias article div{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+}
+#tecnologias p{
+    padding:2px 10px;
+    border-radius:5px;
+    background-color:var(--primary-color);
+    display:inline-block;
+}
+#tecnologias h2{
+    font-size:3rem;
+    text-transform:capitalize;
+    text-align:center;
+}
+#tecnologias ul{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+#tecnologias li{
+    max-width:70px;
+}
+@media screen and (max-width:550px){
+    #tecnologias h2{
+        font-size:2rem;
+    }
+    #tecnologias li{
+        max-width:60px;
+    }
+}

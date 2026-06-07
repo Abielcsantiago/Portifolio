@@ -1,0 +1,131 @@
+#bttn-mobile{display:none;}
+/* header{
+    position:fixed;
+    left:0;
+    right:0;
+    top:0;
+} */
+header .align-content{
+    display:flex;
+    justify-content: space-between;
+    padding-top:30px;padding-bottom:30px;
+    align-items:center;
+}
+.logo{
+    font-size:2rem;
+    font-weight:bold;
+}
+nav ul{
+    display:flex;
+    gap:20px;
+}
+nav ul a::after{
+    content:"";
+    display:block;
+    height:2px;
+    width:0;
+    background-color:var(--details-color);
+    margin:0 auto;
+    transition-duration:.5s;
+}
+nav ul a:hover::after{
+    width:100%;
+}
+header .col-2{
+    display:flex;
+    align-items:center;
+}
+#change-theme{
+    width:35px;
+    padding:7px;
+    border-radius:5px;
+    border:1px solid var(--details-color);
+}
+
+#change-theme p{
+    display:none;
+}
+.dark #change-theme{
+    background-color:var(--details-color);
+}
+#bttn-curriculo{
+    padding:9px 20px;
+    background-color:var(--details-color);
+    color:var(--primary-color);
+    border-radius:10px;
+}
+#bttns-nav{
+    margin-left:40px;
+    display:flex;
+    gap:20px;
+}
+@media (max-width:950px){
+    #bttn-mobile{
+        display:block;
+        width:40px;
+        position:fixed;
+        right:20px;
+        top:30px;
+        padding:10px;
+        border-radius:5px;
+        z-index:1000;
+    }
+    .dark #bttn-mobile{
+        background-color:var(--details-color);
+    }
+    header .col-2{
+        display:none;
+    }
+    header .col-2.mobile{
+        display:flex;
+        position:fixed;
+        right:0;
+        top:0;
+        bottom:0;
+        flex-direction:column;
+        justify-content: space-between;
+        align-items:stretch;
+        padding-top:100px;
+        gap:30px;
+        width:300px;
+    }
+    .mobile ul{
+        flex-direction:column ;
+        justify-items: stretch;
+        gap:15px;
+    }
+    nav ul a{
+        display:block;
+        padding:3px 20px;
+    }
+    nav ul a:after{
+        display:none;
+    }
+    nav ul a:hover{
+        background-color:var(--details-color);
+        color:var(--primary-color);
+    }
+    #bttns-nav{
+        flex-direction: column;
+        padding:0 20px 20px 20px;
+        margin:0;
+    }
+    #change-theme{
+        width:100%;
+        display:flex;
+        justify-content: space-between;
+        align-items:center;
+    }
+    #change-theme p{
+        display:block;
+        color:var(--details-color);
+    }
+    .dark #change-theme p{
+        color:var(--primary-color);
+    }
+
+    #change-theme img{
+        width:20px;
+    }
+    
+}

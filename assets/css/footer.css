@@ -1,0 +1,71 @@
+footer{
+    padding:50px 0;
+}
+footer .align-content{
+    max-width:1000px;
+    padding:20px;
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap:20px;
+    align-items:center;
+    justify-content: center;
+}
+#div-form{
+    background-color:var(--secundary-color);
+    border-radius:5px; 
+    padding:20px;  
+}
+footer h2{
+    font-size:4rem;
+}
+footer .intro li{
+    font-size:1.5rem;
+    font-weight:bold;
+}
+#contato form{
+    display:grid;
+    grid-template-columns: 1fr;
+    gap:15px;
+}
+#contato input:not(input[type="submit"]){
+    border:1px solid var(--details-color);
+    display: block;
+    width:100%;
+    padding:10px;
+    background-color:var(--primary-color)
+}
+textarea{
+    display:block;
+    width:100%;
+    min-height:100px;
+    border:1px solid var(--details-color);
+    background-color:var(--primary-color);
+    padding:10px;
+    resize:none;
+}
+::placeholder{
+    color:var(--details-color);
+}
+#bttn-enviar{
+    background-color:var(--details-color);
+    color:var(--primary-color);
+    padding:5px 15px;
+    border-radius:5px;
+    justify-self: start;
+}
+
+
+@media screen and (max-width:480px){
+    footer .align-content{
+        grid-template-columns: 1fr;
+    }
+    footer .intro h2{
+        font-size:3rem;
+    }
+    footer .intro li{
+        font-size:1.1rem;
+    }
+    #div-form h3{
+        font-size:1rem;
+    }
+}
